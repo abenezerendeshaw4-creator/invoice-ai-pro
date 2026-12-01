@@ -1,0 +1,17 @@
+Abyssinia Office Supplies PLC
+Bole Road, Addis Ababa
+
+INVOICE
+Invoice No: INV-2025-0147
+Invoice Date: 2025-03-12
+Due Date: 2025-04-11
+Bill To: Meskel Consulting
+
+Description                    Qty   Unit Price     Amount
+A4 Paper (box)                  10       450.00   4,500.00
+Toner cartridge HP 85A           2     2,750.00   5,500.00
+Office chair                     1     8,000.00   8,000.00
+
+Subtotal: ETB 18,000.00
+VAT (15%): ETB 2,700.00
+Total: ETB 20,700.00
